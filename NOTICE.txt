@@ -1,22 +1,22 @@
 offAIce에 들어 있는 다른 사람의 프로그램
 
-안드로이드판
-- proot (Termux 포크 5.1.107.104): GPL-2.0 이상. https://github.com/termux/proot
-- talloc 2.5.0: LGPL-3.0 이상. https://talloc.samba.org
-  두 프로그램의 소스와 고친 내용과 만드는 방법은 함께 올린 offAIce-android-source.tar.gz에 있습니다.
-- 우분투 24.04 기본 이미지와 패키지: 패키지마다 다릅니다. 폰 안 리눅스의 /usr/share/doc/<패키지>/copyright에 적혀 있고
-  소스는 https://packages.ubuntu.com 에서 같은 판을 받을 수 있습니다.
-- Node.js: MIT. https://github.com/nodejs/node
-- Tailscale(tsnet): BSD-3-Clause. Copyright (c) Tailscale Inc & contributors. https://github.com/tailscale/tailscale
-- AndroidX와 Jetpack Compose, Apache Commons Compress, ZXing: Apache-2.0
-- herdr: https://herdr.dev
+이름과 라이선스 전문은 앱 안에 모두 있습니다. 안드로이드판은 앱 설정의 오픈소스 라이선스, 윈도우판과 맥판은 앱 화면 맨 아래, 오피스는 설정의 시스템 탭에서 볼 수 있습니다.
 
-윈도우판과 맥판
-- Node.js(설치할 때 nodejs.org에서 받습니다): MIT
-- Go 라이브러리(purego, golang.org/x): Apache-2.0, BSD-3-Clause
+소스를 함께 내는 것 (offAIce-open-source.tar.gz)
+- proot (Termux 포크 5.1.107.104): GPL-2.0 이상. 안드로이드판. https://github.com/termux/proot
+- talloc 2.5.0: LGPL-3.0 이상. 안드로이드판. https://talloc.samba.org
+- web-push 4.0.0: MPL-2.0. 세 판 모두. https://github.com/web-push-libs/web-push
 
-공통 (오피스 화면과 서버)
-- React, Hono, marked 등 npm 라이브러리: 대부분 MIT
-- Pretendard, Jua 글꼴: SIL Open Font License 1.1
+그 밖에 들어 있는 것
+- 안드로이드판: Tailscale tsnet(BSD-3-Clause, Copyright (c) Tailscale Inc & contributors)과 Go 라이브러리(BSD, MIT, Apache-2.0), AndroidX와 Jetpack Compose와 Kotlin과 Apache Commons와 ZXing(Apache-2.0)
+- 윈도우판과 맥판: systray와 purego(Apache-2.0), dbus와 golang.org/x(BSD)
+- 오피스 화면과 서버: React, Hono, marked 등(MIT, ISC, BSD), PDF.js와 DOMPurify(Apache-2.0), ONNX Runtime Web(MIT)
+- 글꼴: Pretendard, Jua(SIL Open Font License 1.1)
 
-Claude Code, Codex, Antigravity는 들어 있지 않습니다. 설치할 때 각 회사의 공식 주소에서 받고 그 회사의 약관을 따릅니다.
+들어 있지 않고 설치할 때 공식 주소에서 받는 것
+- 안드로이드판: Ubuntu 24.04 기본 이미지와 패키지(ubuntu.com), Node.js(nodejs.org), herdr(herdr.dev)
+- 윈도우판과 맥판: Node.js, herdr
+- 세 판 모두: Claude Code, Codex, Antigravity (각 회사의 약관을 따릅니다)
+- 사용자가 고를 때만: 슈퍼토닉 3 목소리 모델(Hugging Face, OpenRAIL-M과 쓰임 제한), rclone(MIT)
+
+상표는 각 권리자의 것이며 어떤 제품인지 알리려고 이름만 적었습니다.
