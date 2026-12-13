@@ -14,7 +14,7 @@
 | 맥 | [offAIce-mac.zip](https://github.com/jyh1541/offAIce_releases/releases/latest/download/offAIce-mac.zip) | macOS 13 이상. 실제 맥에서 충분히 시험하지 못한 시험판 |
 | 안드로이드 | [offAIce-android.apk](https://github.com/jyh1541/offAIce_releases/releases/latest/download/offAIce-android.apk) | 안드로이드 8 이상 (64비트)과 저장 공간 4GB. 늘 켜 둘 안 쓰는 폰을 권합니다 |
 
-지난 판은 [릴리즈 목록](https://github.com/jyh1541/offAIce_releases/releases)에 있습니다.
+바뀐 점과 지난 판은 [릴리즈 목록](https://github.com/jyh1541/offAIce_releases/releases)에 있습니다. 새 버전이 나오면 깔아 둔 오피스가 알려 줍니다.
 
 ## 설치
 
@@ -53,7 +53,8 @@
 - AI에게 맡긴 일의 내용은 그 AI를 운영하는 회사로 갑니다.
 - 음성 입력은 쓰는 브라우저의 음성 인식을 거칩니다. 크롬이라면 Google 서버입니다.
 - 알림은 브라우저 회사의 알림 서버를 거치고 내용은 암호화됩니다.
-- 설치와 새 판 확인은 각 프로그램의 공식 주소에 접속합니다.
+- 설치할 때와 작업 프로그램의 새 버전을 확인할 때 각 프로그램의 공식 주소에 접속합니다.
+- offAIce 새 버전이 나왔는지 하루에 네 번쯤 이 저장소의 파일 하나를 받아 봅니다. 이때 따로 보내는 정보는 없습니다.
 
 ## 받은 파일 확인하기
 
