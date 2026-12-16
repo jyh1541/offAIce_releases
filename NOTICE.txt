@@ -17,6 +17,6 @@ offAIce에 들어 있는 다른 사람의 프로그램
 - 안드로이드판: Ubuntu 24.04 기본 이미지와 패키지(ubuntu.com), Node.js(nodejs.org), herdr(herdr.dev)
 - 윈도우판과 맥판: Node.js, herdr
 - 세 판 모두: Claude Code, Codex, Antigravity (각 회사의 약관을 따릅니다)
-- 사용자가 고를 때만: 슈퍼토닉 3 목소리 모델(Hugging Face, OpenRAIL-M과 쓰임 제한), rclone(MIT)
+- 사용자가 고를 때만: 설정에서 설치를 누른 다른 에이전트 프로그램(각 회사의 약관을 따릅니다), 슈퍼토닉 3 목소리 모델(Hugging Face, OpenRAIL-M과 쓰임 제한), rclone(MIT)
 
 상표는 각 권리자의 것이며 어떤 제품인지 알리려고 이름만 적었습니다.
