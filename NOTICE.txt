@@ -11,12 +11,15 @@ offAIce에 들어 있는 다른 사람의 프로그램
 - 안드로이드판: Tailscale tsnet(BSD-3-Clause, Copyright (c) Tailscale Inc & contributors)과 Go 라이브러리(BSD, MIT, Apache-2.0), AndroidX와 Jetpack Compose와 Kotlin과 Apache Commons와 ZXing(Apache-2.0)
 - 윈도우판과 맥판: systray와 purego(Apache-2.0), dbus와 golang.org/x(BSD)
 - 오피스 화면과 서버: React, Hono, marked 등(MIT, ISC, BSD), PDF.js와 DOMPurify(Apache-2.0), ONNX Runtime Web(MIT)
-- 글꼴: Pretendard, Jua(SIL Open Font License 1.1)
+- 글꼴: Pretendard, Jua, Do Hyeon, Yeon Sung, Gowun Dodum, Gowun Batang(SIL Open Font License 1.1)
 
 들어 있지 않고 설치할 때 공식 주소에서 받는 것
 - 안드로이드판: Ubuntu 24.04 기본 이미지와 패키지(ubuntu.com), Node.js(nodejs.org), herdr(herdr.dev)
 - 윈도우판과 맥판: Node.js, herdr
 - 세 판 모두: Claude Code, Codex, Antigravity (각 회사의 약관을 따릅니다)
-- 사용자가 고를 때만: 설정에서 설치를 누른 다른 에이전트 프로그램(각 회사의 약관을 따릅니다), 슈퍼토닉 3 목소리 모델(Hugging Face, OpenRAIL-M과 쓰임 제한), rclone(MIT)
+- 사용자가 고를 때만: 설정에서 설치를 누른 다른 에이전트 프로그램(각 회사의 약관을 따릅니다), 슈퍼토닉 3 목소리 모델(Hugging Face, OpenRAIL-M과 쓰임 제한), 안드로이드판의 오피스 브라우저에 쓰는 Chromium(BSD 등, Playwright의 공식 주소에서 받습니다)
+
+함께 쓰도록 안내만 하는 것
+- 안드로이드판의 드라이브 연결: Autosync for Google Drive와 OneSync(MetaCtrl). Play 스토어에서 직접 설치하고 그 회사의 약관과 요금을 따릅니다
 
 상표는 각 권리자의 것이며 어떤 제품인지 알리려고 이름만 적었습니다.
