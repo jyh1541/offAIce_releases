@@ -15,7 +15,7 @@ offAIce에 들어 있는 다른 사람의 프로그램
 
 들어 있지 않고 설치할 때 공식 주소에서 받는 것
 - 안드로이드판: Ubuntu 24.04 기본 이미지와 패키지(ubuntu.com), Node.js(nodejs.org), herdr(herdr.dev)
-- 윈도우판과 맥판: Node.js, herdr
+- 윈도우판과 맥판: Node.js, herdr, 음성 받아쓰기 실행기 CrispASR(MIT, GitHub)와 모델 Cohere Transcribe 2 Nano(Apache-2.0, Hugging Face)와 컴퓨터에 없을 때 ffmpeg(LGPL, BtbN GitHub, 윈도우·리눅스)
 - 세 판 모두: Claude Code, Codex, Antigravity (각 회사의 약관을 따릅니다)
 - 사용자가 고를 때만: 설정에서 설치를 누른 다른 에이전트 프로그램(각 회사의 약관을 따릅니다), 슈퍼토닉 3 목소리 모델(Hugging Face, OpenRAIL-M과 쓰임 제한), 안드로이드판의 오피스 브라우저에 쓰는 Chromium(BSD 등, Playwright의 공식 주소에서 받습니다)
 
