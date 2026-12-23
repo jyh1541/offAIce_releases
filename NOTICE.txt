@@ -1,22 +1,22 @@
 offAIce에 들어 있는 다른 사람의 프로그램
 
-이름과 라이선스 전문은 앱 안에 모두 있습니다. 안드로이드판은 앱 설정의 오픈소스 라이선스, 윈도우판과 맥판은 앱 화면 맨 아래, 오피스는 설정의 시스템 탭에서 볼 수 있습니다.
+이름과 라이선스 전문은 앱 안에 모두 있습니다. 안드로이드판은 앱 설정의 오픈소스 라이선스, 윈도우판과 맥판과 리눅스판은 앱 화면 맨 아래, 오피스는 설정의 시스템 탭에서 볼 수 있습니다.
 
 소스를 함께 내는 것 (offAIce-open-source.tar.gz)
 - proot (Termux 포크 5.1.107.104): GPL-2.0 이상. 안드로이드판. https://github.com/termux/proot
 - talloc 2.5.0: LGPL-3.0 이상. 안드로이드판. https://talloc.samba.org
-- web-push 4.0.0: MPL-2.0. 세 판 모두. https://github.com/web-push-libs/web-push
+- web-push 4.0.0: MPL-2.0. 모든 판. https://github.com/web-push-libs/web-push
 
 그 밖에 들어 있는 것
 - 안드로이드판: Tailscale tsnet(BSD-3-Clause, Copyright (c) Tailscale Inc & contributors)과 Pion WebRTC(MIT)와 Go 라이브러리(BSD, MIT, Apache-2.0), AndroidX와 Jetpack Compose와 Kotlin과 Apache Commons와 ZXing(Apache-2.0)
-- 윈도우판과 맥판: systray와 purego(Apache-2.0), Pion WebRTC(MIT), dbus와 uuid와 anet과 rsc.io/qr과 golang.org/x(BSD)
+- 윈도우판과 맥판과 리눅스판: systray와 purego(Apache-2.0), Pion WebRTC(MIT), dbus와 uuid와 anet과 rsc.io/qr과 golang.org/x(BSD)
 - 오피스 화면과 서버: React, Hono, marked 등(MIT, ISC, BSD), PDF.js와 DOMPurify와 SheetJS와 docx-preview(Apache-2.0), rhwp와 ONNX Runtime Web(MIT)
 - 글꼴: Pretendard, Jua, Do Hyeon, Yeon Sung, Gowun Dodum, Gowun Batang(SIL Open Font License 1.1)
 
 들어 있지 않고 설치할 때 공식 주소에서 받는 것
 - 안드로이드판: Ubuntu 24.04 기본 이미지와 패키지(ubuntu.com), Node.js(nodejs.org), herdr(herdr.dev)
-- 윈도우판과 맥판: Node.js, herdr, 음성 받아쓰기 실행기 CrispASR(MIT, GitHub)와 모델 Cohere Transcribe 2 Nano(Apache-2.0, Hugging Face)와 컴퓨터에 없을 때 ffmpeg(LGPL, BtbN GitHub, 윈도우·리눅스)
-- 세 판 모두: Claude Code, Codex, Antigravity (각 회사의 약관을 따릅니다)
+- 윈도우판과 맥판과 리눅스판: Node.js, herdr, 음성 받아쓰기 실행기 CrispASR(MIT, GitHub)와 모델 Cohere Transcribe 2 Nano(Apache-2.0, Hugging Face)와 컴퓨터에 없을 때 ffmpeg(LGPL, BtbN GitHub, 윈도우·리눅스)
+- 모든 판: Claude Code, Codex, Antigravity (각 회사의 약관을 따릅니다)
 - 사용자가 고를 때만: 설정에서 설치를 누른 다른 에이전트 프로그램(각 회사의 약관을 따릅니다), 슈퍼토닉 3 목소리 모델(Hugging Face, OpenRAIL-M과 쓰임 제한), 안드로이드판의 오피스 브라우저에 쓰는 Chromium(BSD 등, Playwright의 공식 주소에서 받습니다)
 
 함께 쓰도록 안내만 하는 것
