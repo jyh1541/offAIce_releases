@@ -9,6 +9,7 @@ offAIce에 들어 있는 다른 사람의 프로그램
 
 그 밖에 들어 있는 것
 - 안드로이드판: Tailscale tsnet(BSD-3-Clause, Copyright (c) Tailscale Inc & contributors)과 Pion WebRTC(MIT)와 Go 라이브러리(BSD, MIT, Apache-2.0), AndroidX와 Jetpack Compose와 Kotlin과 Apache Commons와 ZXing(Apache-2.0)
+- 맥판: Tailscale tsnet(BSD-3-Clause, Copyright (c) Tailscale Inc & contributors)과 Go 라이브러리(BSD, MIT, Apache-2.0)
 - 윈도우판과 맥판과 리눅스판: systray와 purego(Apache-2.0), Pion WebRTC(MIT), dbus와 uuid와 anet과 rsc.io/qr과 golang.org/x(BSD)
 - 오피스 화면과 서버: React, Hono, marked 등(MIT, ISC, BSD), PDF.js와 DOMPurify와 SheetJS와 docx-preview(Apache-2.0), rhwp와 ONNX Runtime Web(MIT)
 - 글꼴: Pretendard, Jua, Do Hyeon, Yeon Sung, Gowun Dodum, Gowun Batang(SIL Open Font License 1.1)
